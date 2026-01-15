@@ -1,0 +1,96 @@
+.field-input-content
+    padding: 10px 0 10px 0
+    border: 1px solid $neutral-200
+    border-radius: 8px !important
+.field-input-content-focus
+    border-color: $brown-1000
+    box-shadow: 0 0 0 4px $brown-200
+.field-input-content-red
+    border: 1px solid $red-1000
+// 更改 BS 原始設定 placeholder 、 focus
+.field-input-content
+    color: $neutral-1500
+    &:focus
+        border-color: $brown-1000
+        box-shadow: 0 0 0 4px $brown-200
+        color: $neutral-1500
+    &::placeholder
+        color: $neutral-700
+.field-input-content-pla-neu-12
+    &::placeholder
+        color: $neutral-1200
+.field-input-select
+    color: $neutral-1500
+// 更改 BS form-select 的設定 用新的class 覆蓋 icon 背景顏色、大小、位置距離
+.field-form-select
+    // 顏色更換為 --bs-form-select-bg-img 裡面的 stroke='%23E2B189'數值(設計稿設定為 Secondary 6 #E2B189) / url 換算
+    --bs-form-select-bg-img: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3e%3cpath fill='none' stroke='%23E2B189' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='m2 5 6 6 6-6'/%3e%3c/svg%3e")
+    background-size: 16px 16px
+    background-position: right 20px center
+// 更改 BS form-check 
+.field-switch .form-check-input
+    // 顏色更換為  --bs-form-switch-bg 裡面的 fill='%23FFFFFF' 數值(設計稿設定為 Background-3 #FFFFFF) / url 換算
+    --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23FFFFFF'/%3e%3c/svg%3e")
+    width: 40px !important
+    height: 20px !important
+    &:focus
+        --bs-form-switch-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23FFFFFF'/%3e%3c/svg%3e")
+        box-shadow: 0 0 0 3px $brown-400
+// 深色的按鈕
+.field-check-input-dark
+    background-color: $brown-500
+    border-color: $brown-500
+    &:focus
+        border-color: $brown-1000
+    &:checked
+        background-color: $brown-1000
+        border-color: $brown-1000
+// 淺色的按鈕
+.field-check-input-light
+    background-color: $brown-300
+    border-color: $brown-300
+    &:focus
+        border-color: $brown-300
+    &:checked
+        background-color: $brown-300
+        border-color: $brown-300
+.field-check-box
+    &:focus
+        box-shadow: none
+        border: 1px solid $neutral-200
+    &:checked
+        background-color: $brown-1000
+        border-color: $brown-1000
+// Check Radio 
+.field-check-radio
+    margin-top: 2px
+    &:checked
+        background-color: $brown-1000
+        border-color: $brown-1000
+    &:focus
+        box-shadow: 0 0 0 3px $brown-200
+.field-input
+    textarea
+        &::placeholder
+            color: $neutral-700
+
+// input原生text  隱藏clear
+input::-ms-clear
+    display: none
+// input原生 password 隱藏眼睛
+input::-ms-reveal
+    display: none
+.field-input-content
+    padding: 10px 0 10px 0
+    border: 1px solid $neutral-200
+
+.field-input-icon-search
+    background-image: url('../icon/search-brown.svg')
+    background-size: 20px 20px
+    background-position: 10px center
+    background-repeat: no-repeat
+
+.field-line
+    border-top: 1px solid $brown-300
+    &:last-child
+        border-bottom: 1px solid $brown-300

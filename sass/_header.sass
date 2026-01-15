@@ -1,0 +1,157 @@
+.headerImg
+    width: 40px
+    height: 40px
+    border-radius: 99px
+    +maxcom
+        width: 48px
+        height: 48px
+.headerLogo
+    +maxcom
+        width: 60px
+        height: 60px
+.headerFuneralName
+    border: $brown-500 1px solid
+    border-radius: 40px
+.headerBK
+    +maxcom-2000
+        width: 1900px
+        margin: 0 auto
+.headerBg
+    width: 100%
+    position: fixed
+    top: 0
+    left: 0
+    z-index: 6
+    padding: 16px 20px
+    +ipad
+        padding: 16px 52px
+    +maxcom
+        padding: 24px 20px
+        position: absolute
+    +maxcom-1440
+        padding: 24px 28px
+    +maxcom-1900
+        padding: 24px 60px
+    +maxcom-2000
+        width: 1900px
+        // margin: 0 auto
+.hader-innerPageBk
+    z-index: 8
+
+.header-previousIconBk
+    position: relative
+.header-previousIcon
+    position: absolute
+    left: 0
+    top: 0
+    background: $bg-2
+    border-radius: 10px
+
+.headerIconBg
+    width: 40px
+    height: 40px
+    // background: $bg-2
+    +maxcom
+        width: 44px
+        height: 44px
+        background-color: $bg-2
+        border-radius: 10px
+.headerDropdwonRingBk
+    padding: 0
+    width: 260px
+    background-color: $bg-2
+    position: absolute
+    margin-top: 22px !important
+    right: 0px
+    top: 28px
+    overflow: hidden
+    border-radius: 28px
+    box-shadow: 0 10px 100px rgba(221, 125, 91, 0.102)
+    +maxcom
+        top: 44px
+        left: -218px !important
+.headerDropdwonRing
+    border-bottom: 1px solid $brown-200
+    &:last-child
+        border-bottom: none
+
+.headerDropdwonRingBtn
+    background: $brown-200
+    border-radius: 0 0 16px 16px
+    font-size: 0.9375rem
+    padding: 10px 0
+.headerDropdwonRingDelete
+    text-decoration: underline
+.headerLinkBg
+    padding: 14px 24px 13px 24px
+    border-radius: 10px
+    &:hover
+        background-color: $bg-2
+        .icon-sec-6
+            background-color: $sec-10
+.headerLinkBg.active
+    background-color: $bg-2
+.headerDropdownBtn
+    display: none
+    +maxcom
+        display: flex
+        justify-content: center
+        align-items: center
+        background-color: $bg-2
+        width: 36px
+        height: 36px
+        border-radius: 10px
+.headerDropdownBk
+    position: relative
+    cursor: pointer
+.headerUserDropdown
+    cursor: pointer
+    +maxcom
+        width: auto
+.headerDropdown
+    width: 220px
+    position: absolute
+    padding: 24px 20px 0 20px
+    background-color: $bg-2
+    top: 72px
+    right: 20px
+    box-shadow: 0 10px 100px rgba(221, 125, 91, 0.102)
+    white-space: nowrap
+    +maxcom
+        top: 98px
+        right: 20px
+        padding: 24px 24px 0px 24px
+.headerMainDropdown
+    width: 220px
+    position: absolute
+    padding: 20px 20px 0 20px
+    background-color: $bg-2
+    top: 56px
+    right: 0px
+    box-shadow: 0 10px 100px rgba(221, 125, 91, 0.102)
+    white-space: nowrap
+    +maxcom
+        top: 70px
+        padding: 20px 24px 0px 24px
+.headerDropdown-logoutBt
+    width: 220px
+    padding: 12px 24px
+    background: $brown-200
+    border-radius: 0 0 28px 28px
+    margin-left: -20px
+    +maxcom
+        margin-left: -24px
+
+.headerUserEmail
+    font-size: 0.8125rem
+    font-family: $text-style
+    color: $neutral-600
+    +maxcom
+        font-size: 0.875rem
+
+// .headerUserIcon
+//     width: 1rem
+//     height: 1rem
+.headerDropdwonRingDate
+    font-size: 0.875rem
+    line-height: 1.25rem

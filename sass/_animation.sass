@@ -1,0 +1,65 @@
+// 卡片列表
+// 淡入並向上移動
+.fade-list-enter-active
+    transition: all 0.6s ease
+
+.fade-list-enter-from
+    opacity: 0
+    transform: translateY(25px)
+
+.fade-list-enter-to
+    opacity: 1
+    transform: translateY(0)
+
+// 幻燈片淡入淡出
+.slide-fade-enter-active,
+.slide-fade-leave-active
+    transition: all 0.3s ease
+
+.slide-fade-enter-from
+    opacity: 0
+    transform: translateY(20px)
+
+.slide-fade-enter-to
+    opacity: 1
+    transform: translateY(0)
+
+.slide-fade-leave-from
+    opacity: 1
+    transform: translateY(0)
+
+.slide-fade-leave-to
+    opacity: 0
+    transform: translateY(-10px)
+
+// 縮放進出
+.fade-zoom-enter-active, .fade-zoom-leave-active
+    transition: all 0.4s ease
+
+.fade-zoom-enter-from, .fade-zoom-leave-to
+    opacity: 0
+    transform: scale(0.95)
+
+    // 
+// 左向右滑入 + 淡入淡出
+.slide-horizontal-enter-active,
+.slide-horizontal-leave-active
+    transition: all 0.3s ease
+    // position: absolute
+    // width: 100%
+
+.slide-horizontal-enter-from
+    opacity: 0
+    transform: translateX(-20px) // 從左邊滑進來
+
+.slide-horizontal-enter-to
+    opacity: 1
+    transform: translateX(0)
+
+.slide-horizontal-leave-from
+    opacity: 1
+    transform: translateX(0)
+
+.slide-horizontal-leave-to
+    opacity: 0
+    transform: translateX(20px) // 往右邊滑出去

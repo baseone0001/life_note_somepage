@@ -1,0 +1,110 @@
+// loading 設定
+.loadingBase
+    width: 100%
+    height: 100vh
+    z-index: 999
+    // opacity: 1
+    background: $brown-100
+    position: fixed
+    -webkit-animation: loadingBase 1200ms linear 3000ms infinite forwards
+    animation: loadingBase 1200ms linear 3000ms infinite forwards
+@-webkit-keyframes loadingBase
+    0%
+    opacity: 1
+    75%
+    opacity: 0.4
+    100%
+    opacity: 0
+@keyframes loadingBase
+    0%
+        opacity: 1
+    75%
+        opacity: 0.4
+    100%
+        opacity: 0
+.loadingBase-ori
+    width: 100%
+    height: 100vh
+    z-index: 999
+    // opacity: 1
+    background: $brown-100
+    position: fixed
+    -webkit-animation: loadingBase 1200ms linear 2800ms infinite forwards
+    animation: loadingBase 1200ms linear 2800ms infinite forwards
+@-webkit-keyframes loadingBase
+    0%
+    opacity: 1
+    75%
+    opacity: 0.4
+    100%
+    opacity: 0
+@keyframes loadingBase
+    0%
+        opacity: 1
+    75%
+        opacity: 0.4
+    100%
+        opacity: 0
+.loadingGif-star
+    width: 100%
+    height: 100%
+    // background: $brown-100
+    position: fixed
+    top: 50%
+    left: 50%
+    transform: translate(-50%, -50%)
+    // z-index: 99
+    display: flex
+    justify-content: center
+    align-items: center
+    opacity: 0
+
+    img
+        width: 180%
+        +computer
+            width: 100%
+.loadingGif-star
+    -webkit-animation: fadeinout 3s linear 400ms infinite forwards
+    animation: fadeinout 3s linear 400ms infinite forwards
+@-webkit-keyframes fadeinout
+    0% 
+    opacity: 0.2
+    100%
+    opacity: 1
+@keyframes fadeinout
+    0%
+        opacity: 0.2
+    100%
+        opacity: 1
+.loadingGif-ori
+    position: fixed
+    background: $brown-100
+    z-index: 99
+    p
+        position: absolute
+        bottom: 40%
+        +ipad
+            bottom: 35%
+    img
+        width: 200%
+        +ipad
+            width: 150%
+        +computer
+            width: 120%
+        +maxcom
+            width: 100%
+        +maxcom-1900
+            width: 90%
+.loadingGif-ori
+    -webkit-animation: fadeinout-2 2200ms linear 800ms infinite forwards
+    animation: fadeinout-2 2200ms linear 800ms infinite forwards
+@-webkit-keyframes fadeinout-2
+    0%
+    opacity: 0.2
+    100%
+    opacity: 1
+@keyframes fadeinout-2
+    0%
+        opacity: 0.2
+    100%
+        opacity: 1

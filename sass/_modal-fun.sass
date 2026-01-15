@@ -1,0 +1,223 @@
+// 數位靈堂model
+// stepper
+.modFun-stepper
+    position: relative
+    border-radius: 28px
+    z-index: 1
+.modFun-stepper-titBk
+    border-radius: 28px 28px 0 0
+.modFun-stepper-contentBk
+    border-radius: 28px 28px 0 0
+.modFun-steeper-arrow
+    width: 42px
+    height: 42px
+    border-radius: 42px
+    position: absolute
+    left: calc(50% - 16px)
+    bottom: -20px
+    border: 5px solid $bg-2
+    z-index: 2
+    +maxcom
+        transform: rotate(-90deg)
+        top: calc(50% - 14px)
+        left: inherit
+        right: -32px
+        bottom: inherit
+
+// 靈堂場景列表
+.modFun-scene
+    border-radius: 28px
+    overflow: hidden
+    position: relative
+    height: 220px
+.modFun-scene--img
+    position: absolute
+    right: 8%
+    top: 30px
+    width: 166px
+    height: auto
+    z-index: 1
+    +ipad
+        width: 264px
+        top: -20px
+        right: 12%
+    +maxcom
+        right: 20%
+.modFun-scene--ele01
+    position: absolute
+    width: 26px
+    height: auto
+    z-index: 2
+    display: none
+    +ipad
+        display: block
+        left: 30%
+        bottom: 48px
+    +maxcom
+        left: 45%
+.modFun-scene--ele02
+    position: absolute
+    width: 60px
+    height: auto
+    z-index: 1
+    left: 12%
+    bottom: 42px
+    +ipad
+        left: inherit
+        right: 36px
+        bottom: inherit
+        top: 56px
+    +maxcom
+        width: 85px
+        right: 10%
+.modFun-scene--layer
+    position: relative
+    z-index: 2
+
+.modFun-scene--changeBt
+    width: 140px
+
+.modFun-modelBanner
+    width: 100%
+    height: 280px
+    padding: 30px 0
+    // background: $sec-2 url('../img/encryptionGuidelines.svg') no-repeat center
+    // background-size: 200% 100%
+    background: $sec-2
+    text-align: center
+
+// 儀式流程列表
+.modProcess-addNewBt
+    height: 360px
+    +maxcom
+        height: 380px
+
+.modProcess-list
+    border-radius: 28px
+    overflow: hidden
+    padding: 28px
+
+.modProcess-list--article
+    height: 360px
+    background: $green-linear
+    +maxcom
+        height: 380px
+    img
+        mask-image: url('../img/process-mask--01.svg')
+        mask-repeat: no-repeat
+        background: url('../img/process-mask--01.svg')
+        width: 260px
+        height: 250px
+        position: absolute
+        left: calc(50% - 130px)
+        top: 56px
+        font-size: 0px
+        +maxcom
+            top: 68px
+    .modProcess-list--textTit
+        text-shadow: -1px -1px 0 $green-600,1px -1px 0 $green-600,-1px 1px 0 $green-600,1px 1px 0 $green-600
+
+.modProcess-cumulativeTime
+    background: $yellow-800 url('../img/cumulativeTime-bg.svg') no-repeat
+    background-position: center
+    height: 360px
+    border-radius: 28px
+    +maxcom
+        height: 380px
+
+.modProcess-list--classify
+    border-radius: 50px
+    background: rgba(255,255,255,0.82)
+
+.modProcess-list--num
+    width: 38px
+    height: 38px
+
+.modProcess-list--text
+    z-index: 2
+
+.modProcess-list--photo
+    height: 360px
+    background: $yellow-linear
+    +maxcom
+        height: 380px
+    img
+        mask-image: url('../img/process-mask--02.svg')
+        mask-repeat: no-repeat
+        background: url('../img/process-mask--02.svg')
+        width: 260px
+        min-height: 175px
+        mask-size: 260px 175px
+        position: absolute
+        left: calc(50% - 130px)
+        top: 84px
+        font-size: 0px
+        +maxcom
+            top: 76px
+            width: 300px
+            min-height: 200px
+            mask-size: 300px 200px
+            left: calc(50% - 150px)
+    .modProcess-list--textTit
+        text-shadow: -1px -1px 0 $yellow-600,1px -1px 0 $yellow-600,-1px 1px 0 $yellow-600,1px 1px 0 $yellow-600
+
+.modProcess-list--album
+    height: 360px
+    background: $purple-linear
+    +maxcom
+        height: 380px
+    img
+        mask-image: url('../img/process-mask--03.svg')
+        mask-repeat: no-repeat
+        background: url('../img/process-mask--03.svg')
+        width: 260px
+        height: 250px
+        mask-size: 260px 250px
+        position: absolute
+        left: calc(50% - 130px)
+        top: 48px
+        font-size: 0px
+        +maxcom
+            top: 48px
+            width: 280px
+            height: 270px
+            mask-size: 280px 270px
+            left: calc(50% - 140px)
+    .modProcess-list--textTit
+        text-shadow: -1px -1px 0 $purple-600,1px -1px 0 $purple-600,-1px 1px 0 $purple-600,1px 1px 0 $purple-600
+
+// 道別留言列表
+.modMessageList
+    border-radius: 28px
+    border: 1px solid $neutral-200
+    background: $bg-3
+    padding: 8px
+    +ipad
+        display: flex
+        justify-content: between
+        flex-direction: row-reverse
+
+.modMessageList-top
+    border-radius: 24px
+    padding: 16px 20px
+    background: $brown-100
+    +ipad
+        width: 65%
+.modMessageList-bottom
+    border-radius: 24px
+    padding: 16px 12px 8px 12px
+    +ipad
+        width: 35%
+        padding: 16px 28px 16px 12px
+.modMessageList-img
+    border-radius: 12px
+    width: 140px
+    height: auto
+
+.modMessageList-dropDow
+    bottom: 32px
+    right: 28px
+    z-index: 3
+
+.modMessageList-label
+    top: -4px

@@ -1,0 +1,75 @@
+// 綠界信用卡資訊樣式
+// 附錄 / CSS參數定義列表
+// https://developers.ecpay.com.tw/?p=35686
+
+.ecpay-MAIN-CONTENT
+	background: $bg-2 !important
+	padding: 0px !important
+	font-family: $text-style !important
+	font-weight: 500 !important
+
+.ecpay-select-input
+	margin-bottom: 20px !important
+
+.ecpay-select-input
+
+// 信用卡號標題
+// .ecpay-icon-ic_credit dt,.ecpay-icon-ic_daterange dt,.ecpay-icon-ic_lock dt
+
+// 有效期限標題
+.ecpay-icon-ic_daterange
+// 安全碼
+.ecpay-icon-ic_lock
+
+.ecpay-select-input
+	margin-bottom: 12px !important
+
+.ecpay-select-input dt
+	float: inherit !important
+	width: 100% !important
+	color: $sec-15 !important
+	font-size: $input-monitor-title !important
+	line-height: 1 !important
+	padding: 0 0 0 0 !important
+	position: relative !important
+	margin-bottom: 16px !important
+
+.ecpay-select-input dt::before
+	font-size: $input-monitor-title !important
+	line-height: 1 !important
+	position: relative !important
+	left: 0 !important
+	top: 2px !important
+	display: inline-block !important
+	padding: 0 12px 0 0 !important
+	color: $sec-10 !important
+
+.ecpay-select-input dd
+	float: inherit !important
+	width: 100% !important
+	margin: 0 !important
+
+.ecpay-col-d-50
+	width: 100% !important
+	margin-right: 0px !important
+
+// .ecpay-red
+// 	height: 10px !important
+
+.ecpay-card-info-tab .ecpay-card-status-line
+	height: 10px !important
+
+.ecpay-select-input dd input
+	font-size: $input-monitor-title !important
+	position: relative !important
+	color: $neutral-1500 !important
+	padding: 10px 16px !important
+	border: 1px solid $neutral-200 !important
+	border-radius: 8px !important
+	background: $bg-3 !important
+	&:focus
+		border-color: $brown-1000 !important
+		box-shadow: 0 0 0 4px $brown-200 !important
+		color: $neutral-1500 !important
+	&::placeholder
+		color: $neutral-700 !important

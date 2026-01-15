@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- layout css -->
+    <link rel="stylesheet" href="./css/layout.css" />
+</head>
+<body>
+    <div class="ele-lifeRet row g-5 mb-5 sortArea" id="stepVid1">
+        <div class="col-12 col-md-6 col-xl-4" v-for="item in 4" :key="item.id">
+          <div class="row flex-xl-row-reverse">
+            <!-- 圖片 -->
+            <div class="col-12 ps-xl-0">
+              <div class="ebook-vid-lib-bg p-0 ele-alb-bg-pic">
+                <img class="ebook-alb-bg-img w-100" src="\img\about-key--05.png" />
+              </div>
+            </div>
+            <!-- 文字區塊 -->
+            <div class="col-12 pe-xl-0">
+              <div
+                class="ebook-vid-lib-text p-5 p-xl-6 position-relative sortable d-flex justify-content-between flex-column"
+              >
+                <!-- dropdownMenu -->
+
+                <div
+                  class="dropdown-trigger position-absolute ele-vid-lib-drop-icon"
+                  id="dropdownMenuButton1"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  <div class="icon icon-vertical-menu icon-w-16 icon-sec-6"></div>
+                  <ul
+                    class="dropdown-menu ele-card-border frontPage_EditBtn"
+                    aria-labelledby="dropdownMenuButton1"
+                  >
+                    <li class="text-end" @click.stop.prevent="edit(item)">
+                      <a class="typo-large-caption typo-large-lh-caption col-brown-10" href="#"
+                        >編輯筆記</a
+                      >
+                    </li>
+                    <li class="text-end" @click.stop.prevent="remove(item)">
+                      <a class="typo-large-caption typo-large-lh-caption col-neutral-10" href="#"
+                        >刪除筆記</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+                <!-- 箭頭 -->
+                <div class="position-absolute ele-vid-lib-arrow">
+                  <div class="ele-lifeRet-arrow ele-fourTask-arrow col-bg-brown-8 d-inline-block">
+                    <div
+                      class="icon icon-pry-1 icon-diagonal-line-arrow-upper-right d-inline-block"
+                    ></div>
+                  </div>
+                </div>
+                <!-- 筆記名稱 -->
+                <div class="mb-4 mb-xl-15">
+                  <h5
+                    class="pe-5 ele-vid-lib-tit typo-small-sm-h5 typo-large-xl-h6 typo-small-lh-sm-h5 typo-large-lh-xl-h6 typo-serif typo-fw-500 col-neutral-15"
+                  >
+                    {{ ' 王大明的筆記 ' }}
+                  </h5>
+                </div>
+                <!-- 出版日期 -->
+                <div class="d-flex align-items-start">
+                  <p
+                    class="typo-lh--1 typo-small-sm-caption typo-large-lg-caption typo-fw-500 me-2 col-brown-10"
+                  >
+                    {{ '出版日期：2026/01/25' }}
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    
+        
+      </div>
+</body>
+</html>

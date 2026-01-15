@@ -1,0 +1,127 @@
+/*基底通用設定*/
+:root
+	--swiper-pagination-color: #be8353
+	scrollbar-gutter: stable
+body
+	font-size: 100%
+	background-color: $bg-1 !important
+	// @include typoBasic
+	// background: $bg-gray-100 url(../images/page-bg.png) repeat
+	background-size: auto 100%
+	line-height: 0
+	@include maxcom
+		background-size: 100% auto
+
+a
+	// @include typoBasic
+	text-decoration: none
+	-webkit-transition: all 0.3s ease-in-out
+	-moz-transition: all 0.3s ease-in-out
+	-o-transition: all 0.3s ease-in-out
+	-ms-transition: all 0.3s ease-in-out
+	transition: all 0.3s ease-in-out
+	letter-spacing: 0.5px
+	&:hover
+		text-decoration: none
+ul
+	padding: 0
+img
+	// transition: all 0.5s ease-in-out
+
+.router-link
+	&:hover,&:active,&:focus
+		text-decoration: none
+
+/*反白字體*/
+::selection
+	background: $brown
+	color: #FFF
+
+/*按下無藍色框*/
+// *
+// 	-webkit-tap-highlight-color: rgba(66,125,245,0.54)
+
+/*無障礙focus用*/
+// *:focus
+	// outline: rgba(255,70,31,0.26) solid medium 
+	// border: rgba(213,0,0,0.26) solid medium 
+	// box-shadow: 0px 0px 0px 3px  rgba(213,0,0,0.26)
+
+/*scrollbar*/
+html
+	&::-webkit-scrollbar
+		width: 10px
+		height: 10px
+	&::-webkit-scrollbar-track
+		background: $bg-1
+html
+	&::-webkit-scrollbar-thumb
+		background: $brown-700
+		// border-radius: 10px
+html
+	&::-webkit-scrollbar-thumb:hover
+		background: $brown
+
+// progress[value]
+// 	-webkit-appearance: none
+// 	appearance: none
+// 	width: 100%
+// 	height: 8px
+
+// progress[value]::-webkit-progress-bar
+// 	background-color: $text-gray-200
+// 	border-radius: 4px
+// 	box-shadow: 0 0 10px rgba(34,34,34,.08)
+
+// progress[value]::-webkit-progress-value
+// 	background: $color-info
+// 	border-radius: 4px
+// 	box-shadow: 0 0 10px rgba(34,34,34,.12)
+
+/*列印隱藏區域*/
+// .print_hidden
+// 	@include print
+// 		display: none
+
+/*頁面框架及常用設定*/
+
+.clear
+	clear: both
+
+.overflow-hidden
+	overflow: hidden
+
+.floatRight
+	float: right
+
+.floatLeft
+	float: left
+
+/*頁面結構內距*/
+.baseContruction
+	width: 100%
+	padding-left: 20px
+	padding-right: 20px
+	+ipad
+		//寬 688px
+		width: 43em
+		margin: 0 auto
+		padding-left: 0px
+		padding-right: 0px
+	+maxcom
+		width: 100%
+		padding-left: 26px
+		padding-right: 26px
+	+maxcom-1440
+		//寬 1280px
+		width: 80em
+		padding-left: 0px
+		padding-right: 0px
+
+.mt-05
+	margin-top: 2px
+
+.mb-05
+	margin-bottom: 2px
+.pre-line
+	white-space: pre-line

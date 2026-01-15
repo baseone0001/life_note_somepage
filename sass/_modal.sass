@@ -1,0 +1,334 @@
+.mod-content
+    +ipad
+        padding-right: 31px !important
+        padding-left: 31px !important
+    +maxcom
+        flex-direction: row !important
+        padding: 0 !important
+.mod-btn-close-logIn
+    --bs-btn-close-opacity: 1
+    --bs-btn-close-hover-opacity: 1
+    --bs-btn-close-focus-shadow: 0 0 0 0.25rem rgba(35, 60, 48, 0.25)
+    --bs-btn-close-focus-opacity: 1
+    --bs-btn-close-disabled-opacity: 1
+    top: -48px
+    right: 8px
+    padding: 7px
+    background: $bg-2
+    border-radius: 50%
+    margin: 0
+    +ipad
+        top: -40px
+        right: -24px
+.modArtEncClose
+    top: 20px
+    right: 20px
+.mod-btn-close-logIn-google
+    padding: 6px 0 8px 0
+    background: $bg-3
+    border: 1px solid $neutral-300
+    border-radius: 8px
+    width: 100%
+.mod-input-eye-icon
+    top: 13px
+    right: 20px
+.mod-hit-text
+    text-decoration: underline $brown-1000 solid
+.mod-btn-cre
+    border-radius: 8px
+    width: 100%
+    padding-top: 12px
+    padding-bottom: 10px
+    +maxcom
+        // width: 146px
+.mod-btn-det
+    border-radius: 8px
+    width: 100%
+    margin-top: 16px
+    padding-top: 12px
+    padding-bottom: 10px
+    border: none
+    +maxcom
+        margin-top: 0
+        width: 25%
+.mod-info-pic
+    display: none
+    +maxcom
+        display: block
+        width: 347px
+.mod-info-pic-img
+    display: block
+    width: 347px
+    height: 100%
+    object-fit: cover
+    object-position: center
+    border-top-left-radius: 28px
+    border-bottom-left-radius: 28px
+.mod-info
+    +maxcom
+        padding: 40px 48px 48px 48px
+        width: 100%
+.mod-res-info
+    +maxcom
+        padding: 40px
+.mod-historyBg
+    border-radius: 28px
+    border: none
+    background: $bg-2
+    --bs-modal-bg: $bg-2
+    +maxcom
+        flex-direction: column
+.mod-historyBk
+    padding: 24px 20px 20px 20px
+    +maxcom
+        padding: 32px 40px
+.mod-ul-li
+    list-style-type: disc
+.mod-spinner-border
+    height: 54px
+    width: 54px
+.mod-lifeMil-show-btn-xl
+    +maxcom
+        margin-bottom: 7px
+.mod-lifeMil-xl-closeBtn
+    +maxcom
+        width: 68px
+        height: 44px
+        padding: 0
+.mod-lifeMil-icon
+    +maxcom
+        padding: 14px 22px
+        margin-top: 32px
+        // width: 68px !important
+        // height: 44px !important
+// 加密樣式
+.modKeyLock
+    position: fixed
+    right: calc( 50% - 69px )
+    bottom: 9%
+    border-radius: 50px
+    z-index: 3
+    border: 6px solid $red-400
+    &:hover
+        // opacity: 0.64
+        // border: 10px solid $red-400
+        transition: all 0.5s ease
+        transform: translateY(-8px)
+    // +ipad
+    //     right: 12%
+    //     bottom: 12%
+    // +computer
+    //     right: 8%
+    //     bottom: 9%
+    +maxcom
+        bottom: 2%
+    // +maxcom-1440
+    //     right: 21%
+    //     // bottom: 22%
+    // +maxcom-1900
+    //     right: 22%
+.modKeyUnlock
+    border: 6px solid $green-400
+
+.modalBanner
+    width: 100%
+    // height: 280px
+    padding: 30px 0
+    // background: $sec-2 url('../img/encryptionGuidelines.svg') no-repeat center
+    // background-size: 200% 100%
+    background: $sec-2
+    text-align: center
+    +maxcom
+        padding: 20px 0
+    img
+        width: 40%
+        +ipad
+            width: 35%
+        +computer
+            width: 25%
+        +maxcom
+            width: 20%
+.modal-policy-Banner
+    width: 100%
+    padding: 30px 0
+    background: $blue-200
+    text-align: center
+    +maxcom
+        padding: 20px 0
+    img
+        width: 40%
+        +ipad
+            width: 35%
+        +computer
+            width: 25%
+        +maxcom
+            width: 20%
+
+.modalInfoText
+    width: 100%
+    text-align: justify
+    ul,li
+        color: $neutral-1200
+        font-size: $title-base-phone
+        +maxcom
+            font-size: $title-base-monitor
+.modalArtFooter
+    display: unset
+    button
+        width: 100%
+        +maxcom
+            width: auto
+// 確定加密
+.modalDataConCard
+    border-radius: 20px
+    border: 1px solid $neutral-200
+    background: $bg-3
+    cursor: pointer
+    &:focus
+        background-color: $brown-300
+    &:checked
+        background: $brown-300
+    input
+        right: 24px
+    label
+        cursor: pointer
+// .modalDataConCard:checked
+//     background: $brown-300
+//
+
+// orderList
+.order-card
+    border-radius: 20px
+    border: 1px solid $gray-200
+    // cursor: pointer
+    &:focus
+        background-color: $orange-300
+    &:checked
+        background: $orange-300
+    input
+        right: 24px
+    label
+        cursor: pointer
+
+.modalDataConCardisRead
+    border-radius: 20px
+    border: 1px solid $neutral-200
+    background: $bg-2
+    cursor: pointer
+    &:focus
+        background-color: $brown-300
+    &:checked
+        background: $brown-300
+    input
+        right: 24px
+    label
+        cursor: pointer
+// .modalDataConCard:checked
+//     background: $brown-300
+.form-check
+    .modalDataConCard
+        &:focus
+            background: $brown-300
+.modal-title
+    white-space: nowrap
+// 加密模式
+.modDataCloseBg
+    border-radius: 20px
+.modDataCloseBook
+    // width: 100%
+    // max-height: 140px
+    background: url('../img/encryptionGuidelines.png') no-repeat center
+    background-size: contain
+// 加密模式 解鎖進度狀態
+.modDataColseProStaHeader
+    border-radius: 28px 28px 0 0
+.modDataColseProStaHeaderText
+    p
+        line-height: 42px
+        font-size: 42px
+        +maxcom
+            line-height: 48px
+            font-size: 48px
+.modDataColseProStaContent
+    border-radius: 0 0 28px 28px
+.modDataColseProStaContentLock
+    border-radius: 20px
+    padding: 1px 0 0 0
+.modalUnlock
+    background: $sec-2 url('../img/unlock.svg') no-repeat center
+.modalLock
+    background: $sec-2 url('../img/lock.svg') no-repeat center
+.modal-body
+    &::-webkit-scrollbar
+        width: 10px
+        height: 10px
+    &::-webkit-scrollbar-track
+        background: $bg-1
+    &::-webkit-scrollbar-thumb
+        background: $brown-700
+    &::-webkit-scrollbar-thumb:hover
+        background: $brown
+    // display: none
+    // overflow-x: hidden
+    // overflow-y: auto
+.mod-bg
+    min-width: 320px
+    +ipad
+        width: 500px
+    +maxcom
+        width: 800px
+    border-radius: 28px
+    .headerLogo
+        width: 48px
+        height: 48px
+        +maxcom
+            width: 52px
+            height: 52px
+        &:hover
+            opacity: 80%
+// gif mod test 
+.mod-gif
+    width: 100%
+    text-align: center
+    // height: 100px
+    img
+        width: 100%
+        transform: scale(4.5)
+    video
+        width: 100%
+        transform: scale(4.5)
+
+//分頁按鈕
+.modPageBk
+    width: 100%
+
+.modPage-arrowbt
+    display: inline-block
+    padding: 10px
+    border-radius: 100px
+    border: 1px solid $brown-800
+    background: $brown-1000
+    +maxcom
+        // padding: 20px
+    &:hover,&:active,&:focus
+        background: $brown-800
+
+.modPage-countbt
+    display: inline-block
+    width: 38px
+    height: 38px
+    line-height: 38px
+    border-radius: 100px
+    color: $brown-600
+    +maxcom
+        // padding: 20px
+        width: 42px
+        height: 42px
+        line-height: 42px
+    &:hover,&:active,&:focus
+        color: $brown-1000
+        background: $brown-200
+
+.modPage-countbt--active
+    color: $brown-1000
+    background: $brown-200

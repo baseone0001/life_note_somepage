@@ -1,0 +1,39 @@
+
+// 數位靈堂
+.eleFun-list
+	border-bottom: 1px solid $sec-3
+	&:last-of-type
+		border-bottom: 0px solid $sec-3
+
+.eleFun-vistorList
+	border-radius: 50px
+	display: inline-block
+	padding: 12px 20px
+	margin: 4px
+	&:nth-of-type(4n+1)
+		background: $green-400
+		color: $green-1000
+	&:nth-of-type(4n+2)
+		background: $red-400
+		color: $red-1000
+	&:nth-of-type(4n+3)
+		background: $purple-400
+		color: $purple-1000
+	&:nth-of-type(4n+4)
+		background: $blue-200
+		color: $blue-1000
+
+.eleCircle-bk
+	border-radius: 50px
+	display: inline-flex
+	align-items: center
+	justify-content: center
+
+.eleCircle-bk[data-border-variant="pri"]
+	border: 1px solid $darkgreen-1000
+
+.eleCircle-bk[data-border-variant="pri-08"]
+	border: 1px solid $darkgreen-800
+
+.eleCircle-bk[data-border-variant="sec-04"]
+	border: 1px solid $brown-400

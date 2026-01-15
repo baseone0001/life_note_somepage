@@ -1,0 +1,98 @@
+// 覆蓋BS 原始設定的 sass
+// modal 設定
+// Sign in to your account 會員帳號設定開合表 
+.modal-content
+    border-radius: 28px
+    border: none
+    background: $bg-2
+    --bs-modal-bg: $bg-2
+    // +ipad
+    //     padding-right: 31px !important
+    //     padding-left: 31px !important
+    // // +maxcom
+    //     flex-direction: row !important
+    //     padding: 0 !important
+.modal-content-column
+    border-radius: 28px
+    border: none
+    background: $bg-2
+    --bs-modal-bg: $bg-2
+    +ipad
+        padding-right: 31px !important
+        padding-left: 31px !important
+    +maxcom
+        padding: 0 !important
+.modal-header
+    border: none
+.modal-footer
+    border: none
+// btn 設定
+// 設定字型、字級、字重、行高
+.btn
+    font-family: $text-style
+    font-size: $title-base-monitor
+    font-weight: normal
+    line-height: 1.66
+// row 預設值
+// .row > *
+//     padding-right: 0
+//     padding-left: 0
+.btn:hover
+    color: $bg-2
+// popover 彈出提示框 
+.popover
+    background-color: $bg-3
+    overflow: hidden
+    border-radius: 28px !important
+    color: $neutral-1500
+    border: 1px solid $brown-400
+    // box-shadow: 0 10px 60px rgba(221, 125, 91, 0.30)
+    box-shadow: 0 10px 100px rgba(221, 125, 91, 0.12)
+    max-width: 320px
+    // inset: 0 0 20px 0
+    margin: 0 0 0 20px !important
+    +ipad
+        margin: 0 0 0 0 !important
+    +computer
+        max-width: 400px
+    +maxcom
+        max-width: 440px
+.popover-header
+    border-radius: 28px 28px 0 0
+    border: unset
+    color: $brown-1000
+    background-color: $brown-200
+    padding: 10px 24px 8px 24px
+    font-size: $fz-16
+    line-height: 1.66
+    font-weight: 500
+    +computer
+        font-size: $fz-18
+        padding: 12px 24px 10px 24px
+
+.popover-body
+    font-family: $title-base-phone
+    line-height: 1.75
+    font-weight: 400
+    background-color: $bg-2
+    overflow: hidden
+    padding: 20px 24px
+    +computer
+        font-family: $title-base-monitor
+        line-height: 1.77
+
+.popover .popover-arrow::after, .popover .popover-arrow::before
+    display: none
+
+.popverBk
+    padding: 0
+    width: 260px
+    background-color: $bg-2
+    position: absolute
+    margin-top: 20px !important
+    right: 0px
+    overflow: hidden
+    border-radius: 28px !important
+    +maxcom
+        top: 50px
+        left: -218px !important

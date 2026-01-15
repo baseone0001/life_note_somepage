@@ -1,0 +1,145 @@
+.historyRecodrBk
+    position: relative
+.historyRecordListBk
+    overflow: auto
+.historyRecordTltleBk
+    display: flex
+    +ipad
+        width: 100%
+.historyRecodeNoneBk
+    display: flex
+    flex-direction: column
+    align-items: center
+    padding-bottom: 128px
+.historyRecodeNoneIcon
+    display: flex
+    justify-content: center
+    align-items: center
+    width: 32px
+    height: 32px
+    border-radius: 90px
+.historyRecordTltle-area1
+    width: 150px
+    flex-shrink: 0
+    +maxcom
+        width: 20%
+.historyRecordTltle-area2
+    display: flex
+    padding: 0 24px
+    flex-shrink: 0
+    width: 150%
+    +ipad
+        width: 100%
+    +maxcom
+        width: 80%
+
+.historyRecordList-line
+    height: 12px
+    position: absolute
+    border-right: 2px solid $brown-400
+    top: -12px
+    left: 70px
+    +maxcom-1440
+        left: 80px
+    +maxcom-1900
+        left: 100px
+.historyRecordListBg
+    display: flex
+    position: relative
+    background: linear-gradient(0deg, transparent 48%, $brown-400, transparent 52%)
+    &:first-child
+        .historyRecordList-line
+            display: none
+    &:nth-child(n+2)
+        margin-top: 12px
+
+    +maxcom
+        width: 100%
+.historyRecordList
+    flex-shrink: 0
+    border-radius: 8px
+    border: 1px solid $brown-300
+.historyRecordList-date
+    padding: 14px 16px
+    display: flex
+    justify-content: center
+    align-items: center
+    background: $bg-2
+    position: relative
+    +maxcom
+        width: calc( 20% - 12px )
+
+.historyRecordList-data
+    padding: 14px 24px
+    display: flex
+    flex-shrink: 0
+    align-items: center
+    width: 150%
+    background: $bg-2
+    +ipad
+        width: 100%
+    +maxcom
+        width: 80%
+.historyRecordList-content
+    &:nth-child(1)
+        width: 20%
+    &:nth-child(2)
+        width: 70%
+    &:nth-child(3)
+        width: 20%
+    +maxcom
+        &:nth-child(1)
+            width: 10%
+        &:nth-child(2)
+            width: 80%
+        &:nth-child(3)
+            width: 20%
+.historyRecordList-age
+    border-radius: 14px
+    text-align: center
+    // width: 46px
+    // height: 20px
+    padding: 1px 14px
+.historyRecordList-name
+    width: 100%
+.historyRecordList-browseBtnBg
+    display: flex
+    justify-content: end
+.historyRecordList-browseBtn
+    width: 20px
+    height: 20px
+    border-radius: 3px
+    display: flex
+    justify-content: center
+    align-items: center
+.historyRecordList-browseIcon
+    width: 12px
+    height: 12px
+.historyRecordBtn-com
+    display: flex
+    align-items: center
+    justify-content: center
+    padding: 12px 24px 10px 24px
+
+.historyRecordBtn-phone
+    display: flex
+    align-items: center
+    justify-content: center
+    padding: 12px 24px 10px 24px
+    width: 50%
+.historyRecord-life-line
+    border-left: 4px solid $sec-2
+
+.historyRecord-life-dot
+    position: relative
+    &::after
+        content: ''
+        position: absolute
+        width: 14px
+        height: 14px
+        border-radius: 50%
+        background: white
+        border: 2px solid $sec-8
+        left: -9px
+        top: 6px
+        z-index: 1

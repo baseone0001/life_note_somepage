@@ -1,0 +1,74 @@
+// .navgationBtnBk
+//     height: 70px
+.navgationBtnBg
+    position: fixed
+    bottom: 0
+    width: 100%
+    border-radius: 24px 24px 0 0
+    background: #FFF
+    z-index: 6
+.navgationBtn-fs
+    font-size: 0.75rem
+.navgationBk_endingNote
+    position: fixed
+    height: 100%
+    width: 100%
+    background-color: $bg-1
+    top: 0
+    left: 0
+    z-index: 99
+    overflow-y: scroll
+    // display: none
+.navgationBg
+    padding: 68px 20px 0 20px
+.closeBtn
+    position: absolute
+    top: 20px
+    right: 20px
+    +ipad
+        top: 30px
+        right: 30px
+.navgation
+    background-color: $bg-2
+    border-radius: 12px
+    overflow: hidden
+    // overflow-y: auto
+    border-bottom: 1px solid $brown-300
+
+.navgationChild
+    padding: 10px 20px
+    border-bottom: 1px solid $brown-300
+    &:last-child
+        border-bottom: none
+    //     border-radius: 8px 8px 0 0
+    // &:nth-child(n+2)
+    &:hover
+        background-color: $brown-200
+        a
+            color: $neutral-1500
+        .icon
+            background-color: $sec-10
+.navgationChild.active
+    background-color: $brown-200
+    a
+        color: $neutral-1500
+    .icon
+        background-color: $sec-10
+.navgationRecordBtnBk
+    z-index: 20
+    position: fixed
+    bottom: 0
+    width: 100%
+    border-radius: 28px 28px 0 0
+    background: $bg-2
+    left: 0
+
+.navgationBtn-hamBt
+    position: fixed
+    top: 18px
+    left: 72px
+    z-index: 6
+    +ipad
+        left: 100px
+    +maxcom
+        display: none !important

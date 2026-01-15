@@ -1,0 +1,525 @@
+//Breakpoints
+$grid-breakpoints: (
+  xs: 0,
+  sm: 360px,
+  md: 768px,
+  lg: 1024px,
+  //以下為自定義斷點
+  xl: 1260px,
+  xxl: 1440px,
+  xxxl: 1900px
+);
+
+//Containers
+//原始預設尚無變更
+$container-max-widths: (
+  xs: 0,
+  sm: 360px,
+  md: 768px,
+  lg: 1024px,
+  xl: 1260px,
+  xxl: 1440px,
+  xxxl: 1900px
+);
+
+//原始預設尚無變更
+$spacer: 1rem !default;
+
+//Spacing，運用在margin、padding、gap、gutter上面
+//自定義由4px為基準，從4px-40px
+$spacers: (
+  n1: -4px,
+  n05: -2px,
+  0: 0,
+  p05: 2px,
+  1: 4px,
+  2: 8px,
+  3: 12px,
+  4: 16px,
+  5: 20px,
+  6: 24px,
+  7: 28px,
+  8: 32px,
+  9: 36px,
+  10: 40px,
+  11: 44px,
+  12: 48px,
+  13: 52px,
+  14: 56px,
+  15: 60px,
+  16: 64px,
+  17: 68px,
+  18: 72px,
+  19: 76px,
+  20: 80px,
+  22: 88px,
+  23: 92px,
+  24: 96px,
+  25: 100px,
+  26: 104px,
+  27: 108px,
+  28: 112px,
+  29: 116px,
+  30: 120px,
+  31: 124px,
+  32: 128px,
+  33: 132px,
+  34: 136px,
+  35: 140px,
+  38: 152px,
+  40: 160px,
+  41: 164px,
+  42: 168px,
+  45: 180px,
+  47: 188px,
+  48: 192px
+);
+
+//客製化字體大小
+
+//小視口H1-H6
+$title-base-phone: 1rem;
+$caption-font-size-phone: calc($title-base-phone / 1.125);
+$h6-font-size-phone: $title-base-phone * 1.125;
+$h5-font-size-phone: $h6-font-size-phone * 1.125;
+$h4-font-size-phone: $h5-font-size-phone * 1.125;
+$h3-font-size-phone: $h4-font-size-phone * 1.125;
+$h2-font-size-phone: $h3-font-size-phone * 1.125;
+$h1-font-size-phone: $h2-font-size-phone * 1.125;
+$btn--font-size-phone: 0.9375rem;
+$btns--font-size-phone: 0.875rem;
+//字體大小設定
+$typo-h-phone: (
+  caption: $caption-font-size-phone,
+  p: $title-base-phone,
+  h1: $h1-font-size-phone,
+  h2: $h2-font-size-phone,
+  h3: $h3-font-size-phone,
+  h4: $h4-font-size-phone,
+  h5: $h5-font-size-phone,
+  h6: $h6-font-size-phone,
+  button: $btn--font-size-phone,
+  btns: $btns--font-size-phone
+);
+//行高設定
+$typo-h-phone-lh: (
+  caption: 1.66,
+  p: 1.75,
+  h1: 1.49,
+  h2: 1.54,
+  h3: 1.58,
+  h4: 1.6,
+  h5: 1.6,
+  h6: 1.55
+);
+
+//大視口H1-H6
+$title-base-monitor: 1.125rem;
+$caption-font-size-monitor: calc($title-base-monitor / 1.2);
+$h6-font-size-monitor: $title-base-monitor * 1.2;
+$h5-font-size-monitor: $h6-font-size-monitor * 1.2;
+$h4-font-size-monitor: $h5-font-size-monitor * 1.2;
+$h3-font-size-monitor: $h4-font-size-monitor * 1.2;
+$h2-font-size-monitor: $h3-font-size-monitor * 1.2;
+$h1-font-size-monitor: $h2-font-size-monitor * 1.2;
+$btn-font-size-monitor: 1.03125rem;
+$btns-font-size-monitor: 0.96875rem;
+//字體大小設定
+$typo-h-monitor: (
+  caption: $caption-font-size-monitor,
+  p: $title-base-monitor,
+  h1: $h1-font-size-monitor,
+  h2: $h2-font-size-monitor,
+  h3: $h3-font-size-monitor,
+  h4: $h4-font-size-monitor,
+  h5: $h5-font-size-monitor,
+  h6: $h6-font-size-monitor,
+  button: $btn-font-size-monitor,
+  btns: $btns-font-size-monitor
+);
+//行高設定
+$typo-h-monitor-lh: (
+  caption: 1.6,
+  p: 1.77,
+  h1: 1.43,
+  h2: 1.42,
+  h3: 1.5,
+  h4: 1.54,
+  h5: 1.54,
+  h6: 1.48
+);
+//input 字體大小
+$input-phone-title: 0.9375rem;
+$input-phone-placeholder: $input-phone-title;
+$input-phone-hint: calc($input-phone-title - 1px);
+//電腦input
+$input-monitor-title: 1rem;
+$input-monitor-placeholder: $input-monitor-title;
+$input-monitor-hint: calc($input-phone-title - 1px);
+$input-phone: (
+  title: $input-phone-title,
+  placeholder: $input-phone-placeholder,
+  hint: $input-phone-hint
+);
+$input-monitor: (
+  title: $input-monitor-title,
+  placeholder: $input-monitor-placeholder,
+  hint: $input-monitor-hint
+);
+$input-monitor-lh: (
+  title: 1.5,
+  placeholder: 1.5,
+  hint: 1.6
+);
+$input-phone-lh: (
+  title: 1.33,
+  placeholder: 1.33,
+  hint: 1.42
+);
+//顏色設定
+$darkgreen: #233c30;
+$brown: #be8353;
+$neutral: #656e6b;
+$yellow: #f6f29b;
+$blue: #2cbcee;
+$green: #8fa868;
+$red: #c2594a;
+$purple: #cbaaba;
+$bg: #fcd6b9;
+$bg-1: #fdf5ef;
+$bg-2: #fffbf7;
+$bg-3: #ffffff;
+//icon
+
+$sec-15: #040000;
+$sec-10: #be8353;
+$sec-9: #c98f5f;
+$sec-8: #d29a6c;
+$sec-7: #dba57a;
+$sec-6: #e2b189;
+$sec-5: #eabe9a;
+$sec-3: #f6d8be;
+$sec-2: #fae4d3;
+$pry-10: #233c30;
+$pry-5: #8c9f96;
+$pry-3: #b8c5c0;
+$pry-1: #f3f6f5;
+$neu-10: #656e6b;
+$neu-7: #939a98;
+$neu-6: #a2a9a7;
+$neu-5: #b2b7b5;
+$gre-10: #8fa868;
+$pur-10: #cbaaba;
+$red-10: #c2594a;
+$blu-10: #2cbcee;
+$colors: (
+  'darkgreen': $darkgreen,
+  'brown': $brown,
+  'neutral': $neutral,
+  'yellow': $yellow,
+  'blue': $blue,
+  'green': $green,
+  'red': $red,
+  'purple': $purple
+);
+//修改顏色設定
+//darkgreen
+// $darkgreen-100: tint-color($darkgreen, 90%);
+// $darkgreen-200: tint-color($darkgreen, 80%);
+// $darkgreen-300: tint-color($darkgreen, 70%);
+// $darkgreen-400: tint-color($darkgreen, 60%);
+// $darkgreen-500: tint-color($darkgreen, 50%);
+// $darkgreen-600: tint-color($darkgreen, 40%);
+// $darkgreen-700: tint-color($darkgreen, 30%);
+// $darkgreen-800: tint-color($darkgreen, 20%);
+// $darkgreen-900: tint-color($darkgreen, 10%);
+// $darkgreen-1000: $darkgreen;
+// $darkgreen-1100: shade-color($darkgreen, 10%);
+// $darkgreen-1200: shade-color($darkgreen, 20%);
+// $darkgreen-1300: shade-color($darkgreen, 30%);
+// $darkgreen-1400: shade-color($darkgreen, 40%);
+// $darkgreen-1500: shade-color($darkgreen, 50%);
+$darkgreen-100: #f3f6f5;
+$darkgreen-200: #d0d9d5;
+$darkgreen-300: #b8c5c0;
+$darkgreen-400: #a2b2aa;
+$darkgreen-500: #8c9f96;
+$darkgreen-600: #778b82;
+$darkgreen-700: #61776d;
+$darkgreen-800: #4b6459;
+$darkgreen-900: #385044;
+$darkgreen-1000: $darkgreen;
+$darkgreen-1100: #1b2f25;
+$darkgreen-1200: #14231c;
+$darkgreen-1300: #0c1712;
+$darkgreen-1400: #070b0a;
+$darkgreen-1500: #040000;
+//brown
+// $brown-100: tint-color($brown, 10%);
+// $brown-200: tint-color($brown, 80%);
+// $brown-300: tint-color($brown, 30%);
+// $brown-400: tint-color($brown, 40%);
+// $brown-500: tint-color($brown, 50%);
+// $brown-600: tint-color($brown, 40%);
+// $brown-700: tint-color($brown, 30%);
+// $brown-800: tint-color($brown, 20%);
+// $brown-900: tint-color($brown, 10%);
+// $brown-1000: $brown;
+// $brown-1100: shade-color($brown, 10%);
+// $brown-1200: shade-color($brown, 20%);
+// $brown-1300: shade-color($brown, 30%);
+// $brown-1400: shade-color($brown, 40%);
+// $brown-1500: shade-color($brown, 50%);
+$brown-100: #faf3ed;
+$brown-200: #fae4d3;
+$brown-300: #f6d8be;
+$brown-400: #f0caab;
+$brown-500: #eabe9a;
+$brown-600: #e2b189;
+$brown-700: #dba57a;
+$brown-800: #d29a6c;
+$brown-900: #c98f5f;
+$brown-1000: $brown;
+$brown-1100: #986942;
+$brown-1200: #734f31;
+$brown-1300: #4d3521;
+$brown-1400: #261a10;
+$brown-1500: #040000;
+//neutral
+// $neutral-100: tint-color($neutral, 90%);
+// $neutral-200: tint-color($neutral, 80%);
+// $neutral-300: tint-color($neutral, 70%);
+// $neutral-400: tint-color($neutral, 60%);
+// $neutral-500: tint-color($neutral, 50%);
+// $neutral-600: tint-color($neutral, 40%);
+// $neutral-700: tint-color($neutral, 30%);
+// $neutral-800: tint-color($neutral, 20%);
+// $neutral-900: tint-color($neutral, 10%);
+// $neutral-1000: $neutral;
+// $neutral-1100: shade-color($neutral, 10%);
+// $neutral-1200: shade-color($neutral, 20%);
+// $neutral-1300: shade-color($neutral, 30%);
+// $neutral-1400: shade-color($neutral, 40%);
+// $neutral-1500: shade-color($neutral, 50%);
+$neutral-100: #eff1f0;
+$neutral-200: #e0e2e2;
+$neutral-300: #d0d4d3;
+$neutral-400: #c1c6c4;
+$neutral-500: #b2b7b5;
+$neutral-600: #a2a9a7;
+$neutral-700: #939a98;
+$neutral-800: #848b89;
+$neutral-900: #747d7a;
+$neutral-1000: $neutral;
+$neutral-1100: #565f5d;
+$neutral-1200: #47514e;
+$neutral-1300: #38423f;
+$neutral-1400: #293330;
+$neutral-1500: #1a2421;
+//yellow
+// $yellow-200: tint-color($yellow, 80%);
+// $yellow-400: tint-color($yellow, 60%);
+// $yellow-600: tint-color($yellow, 40%);
+// $yellow-800: tint-color($yellow, 20%);
+// $yellow-1000: $yellow;
+$yellow-200: #fdfceb;
+$yellow-400: #fbfad7;
+$yellow-600: #faf7c3;
+$yellow-800: #f8f5af;
+$yellow-1000: $yellow;
+//Blue
+// $blue-200: tint-color($blue, 80%);
+// $blue-400: tint-color($blue, 60%);
+// $blue-600: tint-color($blue, 40%);
+// $blue-800: tint-color($blue, 20%);
+// $blue-1000: $blue;
+$blue-200: #d5f2fc;
+$blue-400: #abe4f8;
+$blue-600: #80d7f5;
+$blue-800: #56c9f1;
+$blue-1000: $blue;
+//green
+// $green-200: tint-color($green, 80%);
+// $green-400: tint-color($green, 60%);
+// $green-600: tint-color($green, 40%);
+// $green-800: tint-color($green, 20%);
+// $green-1000: $green;
+$green-200: #e9eee1;
+$green-400: #d2dcc3;
+$green-600: #bccba4;
+$green-800: #a5b986;
+$green-1000: $green;
+$green-1100: #728653;
+$green-1200: #56653e;
+//red
+// $red-200: tint-color($red, 80%);
+// $red-400: tint-color($red, 60%);
+// $red-600: tint-color($red, 40%);
+// $red-800: tint-color($red, 20%);
+// $red-1000: $red;
+$red-200: #f3dedb;
+$red-400: #e7bdb7;
+$red-600: #da9b92;
+$red-800: #ce7a6e;
+$red-1000: $red;
+$red-1100: #9b473b;
+//purple
+// $purple-200: tint-color($purple, 80%);
+// $purple-400: tint-color($purple, 60%);
+// $purple-600: tint-color($purple, 40%);
+// $purple-800: tint-color($purple, 20%);
+// $purple-1000: $purple;
+$purple-200: #f5eef1;
+$purple-400: #eadde3;
+$purple-600: #e0ccd6;
+$purple-800: #d5bbc8;
+$purple-1000: $purple;
+//
+$darkgreens: (
+  'darkgreen-100': $darkgreen-100,
+  'darkgreen-200': $darkgreen-200,
+  'darkgreen-300': $darkgreen-300,
+  'darkgreen-400': $darkgreen-400,
+  'darkgreen-500': $darkgreen-500,
+  'darkgreen-600': $darkgreen-600,
+  'darkgreen-700': $darkgreen-700,
+  'darkgreen-800': $darkgreen-800,
+  'darkgreen-900': $darkgreen-900,
+  'darkgreen-1000': $darkgreen-1000,
+  'darkgreen-1100': $darkgreen-1100,
+  'darkgreen-1200': $darkgreen-1200,
+  'darkgreen-1300': $darkgreen-1300,
+  'darkgreen-1400': $darkgreen-1400,
+  'darkgreen-1500': $darkgreen-1500
+);
+$browns: (
+  'brown-100': $brown-100,
+  'brown-200': $brown-200,
+  'brown-300': $brown-300,
+  'brown-400': $brown-400,
+  'brown-500': $brown-500,
+  'brown-600': $brown-600,
+  'brown-700': $brown-700,
+  'brown-800': $brown-800,
+  'brown-900': $brown-900,
+  'brown-1000': $brown-1000,
+  'brown-1100': $brown-1100,
+  'brown-1200': $brown-1200,
+  'brown-1300': $brown-1300,
+  'brown-1400': $brown-1400,
+  'brown-1500': $brown-1500
+);
+$neutrals: (
+  'neutral-100': $neutral-100,
+  'neutral-200': $neutral-200,
+  'neutral-300': $neutral-300,
+  'neutral-400': $neutral-400,
+  'neutral-500': $neutral-500,
+  'neutral-600': $neutral-600,
+  'neutral-700': $neutral-700,
+  'neutral-800': $neutral-800,
+  'neutral-900': $neutral-900,
+  'neutral-1000': $neutral-1000,
+  'neutral-1100': $neutral-1100,
+  'neutral-1200': $neutral-1200,
+  'neutral-1300': $neutral-1300,
+  'neutral-1400': $neutral-1400,
+  'neutral-1500': $neutral-1500
+);
+$yellows: (
+  'yellow-200': $yellow-200,
+  'yellow-400': $yellow-400,
+  'yellow-600': $yellow-600,
+  'yellow-800': $yellow-800,
+  'yellow-1000': $yellow-1000
+);
+$blues: (
+  'blue-200': $blue-200,
+  'blue-400': $blue-400,
+  'blue-600': $blue-600,
+  'blue-800': $blue-800,
+  'blue-1000': $blue-1000
+);
+$greens: (
+  'green-200': $green-200,
+  'green-400': $green-400,
+  'green-600': $green-600,
+  'green-800': $green-800,
+  'green-1000': $green-1000,
+  'green-1100': $green-1100,
+  'green-1200': $green-1200
+);
+$reds: (
+  'red-200': $red-200,
+  'red-400': $red-400,
+  'red-600': $red-600,
+  'red-800': $red-800,
+  'red-1000': $red-1000,
+  'red-1100': $red-1100
+);
+$purples: (
+  'purple-200': $purple-200,
+  'purple-400': $purple-400,
+  'purple-600': $purple-600,
+  'purple-800': $purple-800,
+  'purple-1000': $purple-1000
+);
+//修改主題顏色
+//以下為原本bs的寫法，自行修改
+$primary: $darkgreen;
+$secondary: $brown;
+$warning: $yellow;
+$info: $blue;
+$success: $green;
+$danger: $red;
+// $light: $gray-100;
+// $dark: $gray-900;
+$custom-colors: (
+  'text': $neutral-1500,
+  'purple': $purple
+);
+$theme-colors: (
+  'primary': $primary,
+  'secondary': $secondary,
+  'warning': $warning,
+  'info': $info,
+  'success': $success,
+  'danger': $danger
+);
+$theme-colors: map-merge($theme-colors, $custom-colors);
+
+// 顏色漸層
+$green-linear: linear-gradient($green-800, $green-600);
+$yellow-linear: linear-gradient($yellow-1000, $yellow-400);
+$purple-linear: linear-gradient($purple-1000, $purple-600);
+
+//字型設定
+$text-style: 'Work Sans', sans-serif, 'Noto Sans TC', sans-serif;
+$text-serif: 'breathdemo', 'Noto Serif TC', serif;
+
+// // 客製化column
+// $custom-grid-columns: 4; // 預設值
+
+// // xs: 0,
+// // sm: 360px,
+// // md: 768px,
+// // lg: 1024px,
+// // //以下為自定義斷點
+// // xl: 1260px,
+// // xxl: 1440px,
+// // xxxl: 1900px
+
+// @media (min-width: 768px) {
+//   $custom-grid-columns: 8 !important ; // 在中尺寸螢幕以上，使用 8 欄
+// };
+
+// @media (min-width: 1260px) {
+//   $custom-grid-columns: 9 !important ; // 在大尺寸螢幕以上，使用 9 欄
+// };
+
+// 字體大小變數
+$fz-12: 0.75rem;
+$fz-16: 1rem;
+$fz-18: 1.125rem;
+
+$popover-font-size: $fz-16;

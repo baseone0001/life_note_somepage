@@ -1,0 +1,139 @@
+// 文字相關設定
+$typo-fs--15: 0.9375rem
+$typo-fs--16: 1rem
+$typo-fs--18: 1.125rem
+$typo-fs--20: 1.25rem
+$typo-fs--28: 1.75rem
+$typo-fs--36: 2.25rem
+
+@mixin typoBasic
+    font-family: $text-style
+    font-size: $title-base-monitor
+    color: $neutral-1500
+    line-height: 1.66
+    letter-spacing: 0px
+h1,h2,h3,h4,h5,h6,p,label,button,a,span,input,select,textarea,li,text
+    margin: 0 0 0 0
+    @include typoBasic
+    font-weight: normal
+.bft-dark input, .bft-dark select, .bft-light input, .bft-light select,.bft-dark input, .bft-dark select, .bft-light input, .bft-light select
+    font-family: $text-style !important
+    font-size: $title-base-monitor
+    color: $neutral-1500
+    line-height: 1.66
+    letter-spacing: 0px
+p
+    letter-spacing: 0.2px
+
+ul
+    list-style: none
+
+.typo-fw-400
+    font-weight: 400
+.typo-fw-500
+    font-weight: 500
+.typo-fw-600
+    font-weight: 600
+.typo-fw-700
+    font-weight: 700
+.typo-serif
+    font-family: $text-serif
+.typo-lh--1.typo-lh--1
+    line-height: 1
+.typo-lh--1--5.typo-lh--1--5
+    line-height: 1.5
+.typo-ls--m1
+    letter-spacing: -1px
+.typo-ls-1
+    letter-spacing: 1px
+.typo-ls--0
+    letter-spacing: 0
+.typo-ls--05
+    letter-spacing: -0.5px
+.typo-fz-15
+    font-size: 0.9375rem
+.typo-fz-16
+    font-size: 1rem
+.typo-fz-17
+    font-size: 1.0625rem
+.typo-fz-18
+    font-size: 1.125rem
+.typo-fz-20
+    font-size: 1.25rem
+.typo-fz-48
+    font-size: 48px !important
+.typo-fz-24-40
+    font-size: 24px !important
+    +maxcom
+        font-size: 40px !important
+.typo-fz-30
+    font-size: 30px !important
+.typo-fz-40
+    font-size: 40px !important
+.typo-underline
+    &:hover
+        text-decoration: underline
+.typo-line-clamp--1
+    width: 100%
+    display: -webkit-box
+    -webkit-line-clamp: 1
+    -webkit-box-orient: vertical
+    overflow: hidden
+// 字體大小、行高設定
+// .typo-fs-caption
+//     font-size: $caption-font-size-phone
+//     line-height: 1.66
+//     +maxcom
+//         font-size: $caption-font-size-monitor
+//         line-height: 1.6
+// .typo-fs-p
+//     font-size: $title-base-phone
+//     line-height: 2
+//     +maxcom
+//         font-size: $title-base-monitor
+// .typo-fs-h1
+//     font-size: $h1-font-size-phone
+//     line-height: 1.49
+//     +maxcom
+//         font-size: $h1-font-size-monitor
+//         line-height: 1.43
+// .typo-fs-h2
+//     font-size: $h2-font-size-phone
+//     line-height: 1.68
+//     +maxcom
+//         font-size: $h2-font-size-monitor
+//         line-height: 1.42
+// .typo-fs-h3
+//     font-size: $h3-font-size-phone
+//     line-height: 1.73
+//     +maxcom
+//         font-size: $h3-font-size-monitor
+//         line-height: 1.5
+// .typo-fs-h4
+//     font-size: $h4-font-size-phone
+//     line-height: 1.6
+//     +maxcom
+//         font-size: $h4-font-size-monitor
+//         line-height: 1.54
+// .typo-fs-h5
+//     font-size: $h5-font-size-phone
+//     line-height: 1.8
+//     +maxcom
+//         font-size: $h5-font-size-monitor
+//         line-height: 1.54
+// .typo-fs-h6
+//     font-size: $h6-font-size-phone
+//     line-height: 1.55
+//     +maxcom
+//         font-size: $h6-font-size-monitor
+//         line-height: 1.66
+// .typo-fs-btn
+//     font-size: $btn--font-size-phone
+//     line-height: 1
+//     +maxcom
+//         font-size: $btn-font-size-monitor
+// .typo-fs-btns
+//     font-size: $btns--font-size-phone
+//     line-height: 1
+//     +maxcom
+//         font-size: $btns-font-size-monitor
